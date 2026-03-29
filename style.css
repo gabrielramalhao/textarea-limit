@@ -1,0 +1,11 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#count {
+  position: absolute;
+  top: 140px;
+  left: 1050px;
+}
